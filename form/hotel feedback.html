@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hotel feedback</title>
+</head>
+<body>
+    <h1>Hotel Feedback Form</h1>
+    <p>Thank you for staying with us. Please provide feedback on your recent stay.</p>
+
+    <form>
+        <div>
+            <fieldset>
+                <legend>Personal Information</legend>
+                <div>
+                    <label for="Name">Name</label>
+                    <input type="text" id="Name" name="Name" required placeholder="john">
+                </div>
+                
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="email" required placeholder="example@gmail.com" >
+                </div>
+
+                <div>
+                    <label for="age">Age</label>
+                    <input type="number" name="age" id="age" min="1" max="120">
+                </div>
+            </fieldset>
+        </div>
+
+        <div>
+            <fieldset>
+                <legend>Was this your first time at out hotel?</legend>
+                <div>
+                    <label for="yes">Yes</label>
+                    <input type="radio" id="yes" name="choice" value="yes">
+                    <label for="no">No</label>
+                    <input type="radio" id="no" name="choice" value="no">
+                </div>
+            </fieldset>
+        </div>
+
+        <div>
+            <fieldset>
+                <legend>Why did you choose to stay at our hotel?</legend>
+                <div>
+                    <input type="checkbox" id="ads" name="ads">
+                    <label for="ads">Social media ads</label>
+                        <br>
+                    <input type="checkbox" id="recommendation" name="recommendation">
+                    <label for="recommendation">Friend recommendation</label>
+                        <br>
+                    <input type="checkbox" id="search" name="search">
+                    <label for="search">search engine</label>
+                        <br>
+                    <input type="checkbox" id="price" name="price">
+                    <label for="price">Price</label>
+                </div>
+            </fieldset>
+        </div>
+
+        <div>
+            <fieldset>
+                <legend>Rating</legend>
+                <label for="service">How was the service?</label>
+                <select name="service" id="service" required>
+                    <option value="" disabled selected>
+                        Select a rating
+                    </option>
+                    <option value="poor">Poor</option>
+                    <option value="satisfactory">Satisfactory</option>
+                    <option value="good">Good</option>
+                    <option value="very_good">Very good</option>
+                    <option value="excellent">Excellent</option>
+</select>
+                    <br>
+                <label for="food">how was the food?</label>
+                <select name="food" id="food">
+                    <option value="" disabled selected>Select a rating</option>
+                    <option value="poor">poor</option>
+                    <option value="saticfactory">saticfactory</option>
+                    <option value="good">good</option>
+                    <option value="very good">very good</option>
+                    <option value="Excellent">Excellent</option>
+                </select>
+            </fieldset>
+        </div>
+            <br>
+        <input type="submit" value="submit">
+    </form>
+</body>
+</html>

@@ -1,0 +1,28 @@
+*{
+  margin:0;
+  padding:0;
+}
+body{
+  background-color:white;
+}
+
+#email{
+  padding:50px;
+  margin-top:50px;
+  width:500px;
+  border:2px solid black;
+  box-sizing:border-box;
+}
+
+#top-secret,#confidential {
+  display:inline-block;
+  padding:5px;
+  border:green solid 2px;
+  margin-left:10px;
+  transform:rotate(-45deg);
+}
+
+.blurred{
+  filter:blur(3px);
+}
+}
