@@ -45,7 +45,7 @@ body{
   flex-wrap:wrap;
 }
 
-.column{
+.row{
   display:flex;
   width:120px;
   justify-content: space-between;
